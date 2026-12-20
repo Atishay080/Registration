@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Apply for a VTU Web Technology Lab technical event.">
+  <title>Student Technical Event Registration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="TechConnect home">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span>TechConnect<span class="brand-period">.</span></span>
+      </a>
+      <div class="header-actions">
+        <span class="header-label">BCSL504 · Web Technology Lab</span>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true">◐</span>
+          <span class="theme-label">Dark mode</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div class="intro-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> STUDENT APPLICATION · 2026</p>
+          <h1>Make your next<br><span>move in tech.</span></h1>
+          <p class="intro-description">Join a community of curious builders. Tell us a little about yourself and the areas you’re excited to explore.</p>
+          <div class="intro-note">
+            <span class="note-icon" aria-hidden="true">✦</span>
+            <span>Complete all sections to submit your application.</span>
+          </div>
+        </div>
+        <aside class="event-card" aria-label="Event information">
+          <div class="event-card-top">
+            <span class="event-label">APPLICATION</span>
+            <span class="open-badge"><span></span> OPEN</span>
+          </div>
+          <div class="event-symbol" aria-hidden="true">✳</div>
+          <h2>Student Tech<br>Connect 2026</h2>
+          <p>Learn. Build. Connect.</p>
+          <div class="event-card-footer">
+            <span>VTU · 5th Semester</span>
+            <span>01 / 04</span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="form-layout" aria-label="Registration application">
+        <aside class="form-aside">
+          <p class="aside-heading">YOUR APPLICATION</p>
+          <ol class="progress-list">
+            <li class="progress-item is-current" data-section="personal">
+              <span class="progress-number">01</span><span>Personal details</span>
+            </li>
+            <li class="progress-item" data-section="academic">
+              <span class="progress-number">02</span><span>Academic details</span>
+            </li>
+            <li class="progress-item" data-section="preferences">
+              <span class="progress-number">03</span><span>Preferences</span>
+            </li>
+            <li class="progress-item" data-section="declaration">
+              <span class="progress-number">04</span><span>Declaration</span>
+            </li>
+          </ol>
+          <div class="aside-help">
+            <span class="help-icon" aria-hidden="true">i</span>
+            <p><strong>Need a moment?</strong><br>Your information stays in this application flow and is not saved to a database.</p>
+          </div>
+        </aside>
+
+        <form class="application-form" action="submit.php" method="post" novalidate>
+          <section class="form-section" id="personal-section" aria-labelledby="personal-title">
+            <div class="section-heading">
+              <span class="section-number">01</span>
+              <div><h2 id="personal-title">Personal details</h2><p>First, let’s get to know you.</p></div>
+            </div>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="full_name">Full name <span class="required-mark">*</span></label>
+                <input class="field-control" id="full_name" name="full_name" type="text" autocomplete="name" placeholder="e.g. Ananya Rao" required>
+                <span class="field-error" id="full_name-error"></span>
+              </div>
+              <div class="form-field">
+                <label for="email">Email address <span class="required-mark">*</span></label>
+                <input class="field-control" id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                <span class="field-error" id="email-error"></span>
+              </div>
+              <div class="form-field">
+                <label for="phone">Phone number <span class="required-mark">*</span></label>
+                <input class="field-control" id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile number" maxlength="10" required>
+                <span class="field-error" id="phone-error"></span>
+              </div>
+              <div class="form-field">
+                <label for="dob">Date of birth <span class="required-mark">*</span></label>
+                <input class="field-control" id="dob" name="dob" type="date" required>
+                <span class="field-error" id="dob-error"></span>
+              </div>
+              <fieldset class="form-field full-width">
+                <legend>Gender <span class="required-mark">*</span></legend>
+                <div class="choice-row">
+                  <label class="choice-card"><input type="radio" name="gender" value="Female" required><span>Female</span></label>
+                  <label class="choice-card"><input type="radio" name="gender" value="Male"><span>Male</span></label>
+                  <label class="choice-card"><input type="radio" name="gender" value="Non-binary"><span>Non-binary</span></label>
+                  <label class="choice-card"><input type="radio" name="gender" value="Prefer not to say"><span>Prefer not to say</span></label>
+                </div>
+                <span class="field-error" id="gender-error"></span>
+              </fieldset>
+              <div class="form-field full-width">
+                <label for="address">Address <span class="required-mark">*</span></label>
+                <textarea class="field-control" id="address" name="address" rows="3" placeholder="Your current residential address" required></textarea>
+                <span class="field-error" id="address-error"></span>
+              </div>
+            </div>
+          </section>
+
+          <section class="form-section" id="academic-section" aria-labelledby="academic-title">
+            <div class="section-heading">
+              <span class="section-number">02</span>
+              <div><h2 id="academic-title">Academic details</h2><p>Share where you’re studying.</p></div>
+            </div>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="usn">USN / roll number <span class="required-mark">*</span></label>
+                <input class="field-control" id="usn" name="usn" type="text" placeholder="e.g. 1AB23CS001" required>
+                <span class="field-error" id="usn-error"></span>
+              </div>
+              <div class="form-field">
+                <label for="college">College name <span class="required-mark">*</span></label>
+                <input class="field-control" id="college" name="college" type="text" placeholder="Your college or institution" required>
+                <span class="field-error" id="college-error"></span>
+              </div>
+              <div class="form-field">
+                <label for="branch">Branch / department <span class="required-mark">*</span></label>
+                <select class="field-control" id="branch" name="branch" required>
+                  <option value="">Select your branch</option>
+                  <option value="CSE">Computer Science (CSE)</option>
+                  <option value="ISE">Information Science (ISE)</option>
+                  <option value="ECE">Electronics &amp; Communication (ECE)</option>
+                  <option value="ME">Mechanical (ME)</option>
+                  <option value="Civil">Civil Engineering</option>
+                  <option value="AI &amp; ML">Artificial Intelligence &amp; ML</option>
+                </select>
+                <span class="field-error" id="branch-error"></span>
+              </div>
+              <div class="form-field">
+                <label for="semester">Current semester <span class="required-mark">*</span></label>
+                <select class="field-control" id="semester" name="semester" required>
+                  <option value="">Choose semester</option>
+                  <option value="1st Semester">1st Semester</option><option value="2nd Semester">2nd Semester</option>
+                  <option value="3rd Semester">3rd Semester</option><option value="4th Semester">4th Semester</option>
+                  <option value="5th Semester">5th Semester</option><option value="6th Semester">6th Semester</option>
+                  <option value="7th Semester">7th Semester</option><option value="8th Semester">8th Semester</option>
+                </select>
+                <span class="field-error" id="semester-error"></span>
+              </div>
+            </div>
+          </section>
+
+          <section class="form-section" id="preferences-section" aria-labelledby="preferences-title">
+            <div class="section-heading">
+              <span class="section-number">03</span>
+              <div><h2 id="preferences-title">Registration preferences</h2><p>Help us tailor your experience.</p></div>
+            </div>
+            <div class="form-grid">
+              <div class="form-field full-width">
+                <label for="track">Track / domain of interest <span class="required-mark">*</span></label>
+                <select class="field-control" id="track" name="track" required>
+                  <option value="">Choose a track</option>
+                  <option value="Web Development">Web Development</option>
+                  <option value="Artificial Intelligence &amp; Machine Learning">Artificial Intelligence &amp; Machine Learning</option>
+                  <option value="Data Science">Data Science</option>
+                  <option value="Cybersecurity">Cybersecurity</option>
+                  <option value="Cloud Computing">Cloud Computing</option>
+                  <option value="Internet of Things">Internet of Things</option>
+                </select>
+                <span class="field-error" id="track-error"></span>
+              </div>
+              <fieldset class="form-field full-width">
+                <legend>Technical skills <span class="required-mark">*</span><span class="legend-hint">Select at least one</span></legend>
+                <div class="choice-row skill-choices">
+                  <label class="choice-card"><input type="checkbox" name="skills[]" value="HTML/CSS"><span>HTML / CSS</span></label>
+                  <label class="choice-card"><input type="checkbox" name="skills[]" value="JavaScript"><span>JavaScript</span></label>
+                  <label class="choice-card"><input type="checkbox" name="skills[]" value="PHP"><span>PHP</span></label>
+                  <label class="choice-card"><input type="checkbox" name="skills[]" value="Python"><span>Python</span></label>
+                  <label class="choice-card"><input type="checkbox" name="skills[]" value="Java"><span>Java</span></label>
+                  <label class="choice-card"><input type="checkbox" name="skills[]" value="SQL"><span>SQL</span></label>
+                </div>
+                <span class="field-error" id="skills-error"></span>
+              </fieldset>
+              <fieldset class="form-field full-width">
+                <legend>T-shirt / kit size <span class="required-mark">*</span></legend>
+                <div class="choice-row size-choices">
+                  <label class="choice-card"><input type="radio" name="kit_size" value="XS" required><span>XS</span></label>
+                  <label class="choice-card"><input type="radio" name="kit_size" value="S"><span>S</span></label>
+                  <label class="choice-card"><input type="radio" name="kit_size" value="M"><span>M</span></label>
+                  <label class="choice-card"><input type="radio" name="kit_size" value="L"><span>L</span></label>
+                  <label class="choice-card"><input type="radio" name="kit_size" value="XL"><span>XL</span></label>
+                  <label class="choice-card"><input type="radio" name="kit_size" value="XXL"><span>XXL</span></label>
+                </div>
+                <span class="field-error" id="kit_size-error"></span>
+              </fieldset>
+              <div class="form-field full-width">
+                <label for="statement">Brief statement of purpose <span class="required-mark">*</span></label>
+                <textarea class="field-control" id="statement" name="statement" rows="4" maxlength="500" placeholder="What are you hoping to learn or contribute?" required></textarea>
+                <div class="textarea-footer"><span class="field-error" id="statement-error"></span><span class="character-count"><span id="char-count">0</span> / 500</span></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="form-section declaration-section" id="declaration-section" aria-labelledby="declaration-title">
+            <div class="section-heading">
+              <span class="section-number">04</span>
+              <div><h2 id="declaration-title">Declaration</h2><p>One last thing before you’re all set.</p></div>
+            </div>
+            <label class="agreement-control">
+              <input id="agreement" name="agreement" type="checkbox" value="yes" required>
+              <span class="agreement-box" aria-hidden="true"></span>
+              <span>I confirm that the information provided is accurate and agree to be contacted about this registration. <span class="required-mark">*</span></span>
+            </label>
+            <span class="field-error agreement-error" id="agreement-error"></span>
+            <div class="form-actions">
+              <button class="button button-primary" type="submit">Submit application <span aria-hidden="true">↗</span></button>
+              <button class="button button-secondary reset-button" type="reset">Reset form</button>
+            </div>
+            <p class="form-footnote">Fields marked <span class="required-mark">*</span> are required.</p>
+          </section>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>TechConnect<span class="brand-period">.</span></span></a>
+      <p>Built for curious minds. <span>·</span> BCSL504 Web Technology Lab</p>
+      <span class="footer-year">© 2026</span>
+    </footer>
+  </div>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
